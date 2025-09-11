@@ -157,7 +157,7 @@ const experiences = [
     company_name: "Agate IT",
     icon: agate,
     iconBg: "#E6DEDD",
-    date: "October 2022 - July 2023",
+    date: "October 2022 - Aug 2023",
     points: [
       "Configured switches and routers through Web GUI and  terminal, following documentation. Installed them in server racks, connected and initialized equipment.",
       "Created new instance of Unifi Cloud Controller in an Ubuntu server and adding/setting up new Access Points in the controller. ",
