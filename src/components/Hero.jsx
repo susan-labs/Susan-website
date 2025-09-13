@@ -69,7 +69,7 @@ const Hero = () => {
             <motion.span
               variants={textVariants}
               className="btn btn-blue slidebtn slidebtnblue md:px-[25px] md:py-[14px] px-[5px] py-[10px] text-sm  max-md:w-[40vw]"
-            > <a href="./Susan_Khanal_Resume.docx">
+            > <a href="#">
               Download Resume
               </a>
             </motion.span>
